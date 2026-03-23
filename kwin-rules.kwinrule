@@ -1,0 +1,52 @@
+[Einstellungen für claude Claude]
+Description=Einstellungen für claude Claude
+desktops=0ff07f48-fa3e-439b-b399-5701d65a60ca
+desktopsrule=2
+fullscreen=true
+fullscreenrule=2
+wmclass=claude Claude
+wmclasscomplete=true
+wmclassmatch=1
+
+[Einstellungen für kitty]
+Description=Einstellungen für kitty
+noborder=true
+noborderrule=3
+wmclass=kitty
+wmclassmatch=1
+
+[Einstellungen für spotify]
+Description=Einstellungen für spotify
+above=true
+aboverule=2
+desktops=34974dbf-4fb6-4178-97c3-827e1e6b9c7b
+desktopsrule=2
+fullscreen=true
+fullscreenrule=2
+noborder=true
+noborderrule=2
+wmclass=spotify
+wmclasscomplete=true
+wmclassmatch=2
+
+[Fenster-Einstellungen für discord]
+Description=Fenster-Einstellungen für discord
+desktops=0e555487-16ed-4f8d-a75b-2f990e8eabfb
+desktopsrule=2
+fullscreen=true
+fullscreenrule=2
+noborder=true
+noborderrule=2
+title=Friends - Discord
+types=1
+wmclass=Discord discord
+wmclasscomplete=true
+wmclassmatch=1
+
+[Fenster-Einstellungen für systemsettings]
+Description=Fenster-Einstellungen für systemsettings
+noborder=true
+noborderrule=3
+types=1
+wmclass=systemsettings
+wmclassmatch=1
